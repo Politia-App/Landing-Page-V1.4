@@ -1,0 +1,6 @@
+{
+  "name": "Politia",
+  "description": "Secure Ecclesiastical Infrastructure for Liturgical Life, featuring a real-time Agpeya prayer simulator, multi-translation sacred text reader, and community portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

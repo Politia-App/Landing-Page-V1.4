@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-primary-gold: #d4af37;
+  --color-primary-crimson: #800000;
+  --color-primary-dark: #570000;
+  --color-gold-dark: #735c00;
+  --color-eccl-navy: #1f2251;
+  --color-eccl-bg: #fbf9f8;
+  --color-eccl-card: #ffffff;
+  --color-eccl-border: #eae8e7;
+  --color-eccl-text: #1b1c1c;
+  --color-eccl-muted: #5a413d;
+}
+
+/* Custom styles */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-eccl-bg);
+  color: var(--color-eccl-text);
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+/* Custom scrollbar for liturgical elegance */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-eccl-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-eccl-muted);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary-crimson);
+}
